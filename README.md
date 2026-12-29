@@ -50,6 +50,10 @@ Dentro de un ciclo completo de la senoidal:
 
 Es exactamente ese cambio gradual de ancho, pulso a pulso, lo que — una vez promediado por un filtro LC a la salida — reconstruye la forma senoidal completa a partir de pulsos que solo tienen dos niveles posibles (0V y Vdc).
 
+## Imagen 
+<img width="1890" height="1312" alt="image" src="https://github.com/user-attachments/assets/af0f2859-7d59-4d88-a31b-332ce3d30506" />
+
+
 ## Relación entre las dos frecuencias
 
 - **Frecuencia de la portadora (conmutación):** qué tan rápido conmutan los MOSFETs. Determina cuántos pulsos hay por cada ciclo de salida — más alta = más resolución para aproximar la senoidal, pero más pérdidas de conmutación en los MOSFETs.
